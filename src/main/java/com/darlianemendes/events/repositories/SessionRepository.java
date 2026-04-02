@@ -9,7 +9,6 @@ import java.util.List;
 
 public interface SessionRepository extends ListCrudRepository<Session, Integer> {
 
-    List<Session> findByUser(User user);
     List<Session> findByConference(Conference conference);
 
 }

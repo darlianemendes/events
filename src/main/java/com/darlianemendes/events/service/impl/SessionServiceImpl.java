@@ -36,11 +36,6 @@ public class SessionServiceImpl implements ISessionService {
     }
 
     @Override
-    public List<Session> getAllByUser(User user) {
-        return repository.findByUser(user);
-    }
-
-    @Override
     public List<Session> getAllByConference(Conference conference) {
         return repository.findByConference(conference);
     }

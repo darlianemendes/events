@@ -1,8 +1,6 @@
 package com.darlianemendes.events.service.impl;
 
-import com.darlianemendes.events.model.Session;
 import com.darlianemendes.events.model.Subscription;
-import com.darlianemendes.events.model.User;
 import com.darlianemendes.events.repositories.SubscriptionRepository;
 import com.darlianemendes.events.service.ISubscriptionService;
 import org.springframework.stereotype.Service;
@@ -31,15 +29,5 @@ public class SubscriptionServiceImpl implements ISubscriptionService {
     @Override
     public List<Subscription> getAllSubscriptions() {
         return repository.findAll();
-    }
-
-    @Override
-    public List<Subscription> getAllByUser(User user) {
-        return repository.findByIdUser(user);
-    }
-
-    @Override
-    public List<Subscription> getAllBySession(Session session) {
-        return repository.findByIdSession(session);
     }
 }

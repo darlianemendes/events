@@ -34,13 +34,6 @@ public class SessionController {
         return ResponseEntity.ok(service.getAllSessions());
     }
 
-    @GetMapping("/sessions/user/{id}")
-    public ResponseEntity<List<Session>> getAllSessionsByUser(@PathVariable Integer id) {
-        User user = new User();
-        user.setUserId(id);
-
-        return ResponseEntity.ok(service.getAllByUser(user));
-    }
 
     @GetMapping("/sessions/conference/{id}")
     public ResponseEntity<List<Session>> getAllSessionByConference(@PathVariable Integer id) {

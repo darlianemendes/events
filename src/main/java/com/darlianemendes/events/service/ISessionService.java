@@ -11,7 +11,5 @@ public interface ISessionService {
     Session addSession(Session session);
     Session getSessionById(Integer id);
     List<Session> getAllSessions();
-
-    List<Session> getAllByUser(User user);
     List<Session> getAllByConference(Conference conference);
 }
